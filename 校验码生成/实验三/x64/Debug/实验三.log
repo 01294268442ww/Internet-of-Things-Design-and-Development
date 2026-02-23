@@ -1,0 +1,8 @@
+﻿  main.c
+D:\code\iot-design-and-development\校验码生成\实验三\main.c(54,14): warning C4244: “=”: 从“unsigned short”转换到“unsigned char”，可能丢失数据
+D:\code\iot-design-and-development\校验码生成\实验三\main.c(95,13): warning C4477: “scanf_s”: 格式字符串“%x”需要类型“unsigned int *”的参数，但可变参数 1 拥有了类型“unsigned char *”
+  D:\code\iot-design-and-development\校验码生成\实验三\main.c(95,13):
+  请考虑在格式字符串中使用“%hhx”
+  
+D:\code\iot-design-and-development\校验码生成\实验三\main.c(55,1): warning C4172: 返回局部变量或临时变量的地址: result
+  实验三.vcxproj -> D:\code\iot-design-and-development\校验码生成\x64\Debug\校验码生成.exe
