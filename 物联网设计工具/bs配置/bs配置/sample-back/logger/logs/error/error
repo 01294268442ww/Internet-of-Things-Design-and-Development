@@ -1,0 +1,9 @@
+[2024-05-16T10:42:12.304] [ERROR] error - TypeError: Cannot read property '0' of undefined
+    at C:\Users\15144\Desktop\bs配置\bs配置\sample-back\routes\comconfig.js:210:23
+    at runMicrotasks (<anonymous>)
+    at processTicksAndRejections (internal/process/task_queues.js:95:5)
+    at async C:\Users\15144\Desktop\bs配置\bs配置\sample-back\app.js:152:3
+    at async serve (C:\Users\15144\Desktop\bs配置\bs配置\sample-back\node_modules\koa-static\index.js:53:9)
+    at async logger (C:\Users\15144\Desktop\bs配置\bs配置\sample-back\node_modules\koa-logger\index.js:67:7)
+    at async bodyParser (C:\Users\15144\Desktop\bs配置\bs配置\sample-back\node_modules\koa-bodyparser\index.js:95:5)
+    at async cors (C:\Users\15144\Desktop\bs配置\bs配置\sample-back\node_modules\koa2-cors\dist\index.js:91:9)

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "实验5.4 智能大棚场景仿真设备交互编程", "实验5.4 智能大棚场景仿真设备交互编程\实验5.4 智能大棚场景仿真设备交互编程.csproj", "{B4BA2BF9-7A87-4947-A16E-1B67746A72E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4BA2BF9-7A87-4947-A16E-1B67746A72E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4BA2BF9-7A87-4947-A16E-1B67746A72E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4BA2BF9-7A87-4947-A16E-1B67746A72E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4BA2BF9-7A87-4947-A16E-1B67746A72E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {733F5322-54AB-403E-891D-979503EDBA97}
+	EndGlobalSection
+EndGlobal
